@@ -5,7 +5,7 @@ Last updated: 2026-12-02.
 
 The repo is already public: https://github.com/sgarrepalli27/epochal-pilot (Apache-2.0, 0 stars).
 `main` was last pushed on 2026-11-26 and still describes the old two-scenario layout.
-The generic backbone is on local branch `refactor/generic-scenario-domain` and is not committed.
+The generic backbone is committed on `refactor/generic-scenario-domain` (`a8586f9`). It is not on `main` yet.
 
 ## Decisions
 
@@ -31,7 +31,7 @@ These stay true across the items below.
 
 ## 1. Land the backbone
 
-- [ ] Commit `refactor/generic-scenario-domain` (no keys, no `runs/`, no Epochal cache).
+- [x] Commit `refactor/generic-scenario-domain` (no keys, no `runs/`, no Epochal cache). `a8586f9`.
 - [ ] Open a pull request and get CI green.
 - [ ] Merge to `main`.
 - [ ] Confirm the GitHub README matches the branch: one scenario, `--set meetings`, dry-run command for `fq_2022q1`.
