@@ -38,6 +38,13 @@ All notable changes are documented here. The format follows
   [docs/adding-a-provider.md](docs/adding-a-provider.md).
 
 ### Changed
+- **Generic scenario backbone.** The core no longer contains the Fed checklist or the SEP-gap code.
+  A scenario may set `"domain": "plugin"` and ship `plugin/` (derived facts, a checklist, and
+  question wording). Scenarios without a plugin still run. `fed-quarterly` is no longer a scenario
+  name: it is the default `--set quarterly` calendar of `fed-rates`. `--set meetings` is the 7-day
+  meeting control. `run`, `plan`, and `validate` take `--set`. `--backend rules` or `jev-rules` on a
+  scenario with no plugin exits with an error. A dry run of a scenario with no plugin uses the mock
+  model; a live run of one asks for `--backend` unless `TYPESAFE_API_KEY` is set (then it uses `jev`).
 - **README rewrite** for developers: one-line purpose, Get started (Windows and macOS/Linux),
   the official 6-step pipeline, backtest vs live forecast (score in January), System One vs
   System Two vs rules, how state is built from the public pack or a time-portal API, leak
